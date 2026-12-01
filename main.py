@@ -33,7 +33,7 @@ def j(B,i,q,h,t,o,k,f):
    else:j(B,l,q,h,t,o,k,f)
    h.pop();t.pop();B[a]=w;B[l]=0;B[i]=q;g=1
  if not g and len(h)>1:o.append((tuple(h),tuple(t)))
-def g(B,s):
+def M(B,s):
  c=[]
  for i,q in enumerate(B):
   if q and (q>2)==s:j(B,i,q,[i],[],c,q%2==0,1 if q<3 else -1)
@@ -65,7 +65,7 @@ def f(B,s,d,a,b,y):
   if e[2]==0:return e[1]
   if e[2]==1 and e[1]>=b:return e[1]
   if e[2]==2 and e[1]<=a:return e[1]
- m=g(B,s)
+ m=M(B,s)
  if not m:return -99999+y
  c=[x for x in m if x[1]]
  if d<=0 and not c:return v(B) if s==0 else -v(B)
