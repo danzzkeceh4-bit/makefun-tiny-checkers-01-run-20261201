@@ -19,9 +19,9 @@ def v(B):
  s=0
  for i,q in enumerate(B):
   if q==1:s+=P[i]
-  elif q==2:s+=175+K[i]
+  elif q==2:s+=250+K[i]
   elif q==3:s-=W[i]
-  elif q==4:s-=175+K[i]
+  elif q==4:s-=250+K[i]
  return s
 def j(B,i,q,h,t,o,k,f):
  g=0
@@ -71,7 +71,7 @@ def f(B,s,d,a,b,y):
  if d<=0 and not c:return v(B) if s==0 else -v(B)
  def o(x):
   if e and x==e[3]:return 10000
-  if x[1]:return 1000+sum(100 if B[t] in(1,3) else 175 for t in x[1])
+  if x[1]:return 1000+sum(100 if B[t] in(1,3) else 250 for t in x[1])
   if L.get(y)==x:return 500
   z=x[0][-1]
   if(B[x[0][0]]==1 and z//4==7)or(B[x[0][0]]==3 and not z//4):return 200
